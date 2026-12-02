@@ -1,0 +1,129 @@
+{
+  "version": "V59-R",
+  "base_crc": "A0ABD22B",
+  "crc32": "58537FF7",
+  "sha256": "1778bc5dfc37e9cc5a8951b910bf5b0e9281b25f8019cf8ee96c682cfc53edac",
+  "cartes": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "portes": [
+    {
+      "id": 23,
+      "nom": "Auberge des voyageurs",
+      "porte": [
+        15,
+        8
+      ],
+      "warp": 1
+    },
+    {
+      "id": 24,
+      "nom": "Boutique des forges",
+      "porte": [
+        21,
+        8
+      ],
+      "warp": 2
+    },
+    {
+      "id": 25,
+      "nom": "Centre Pokémon",
+      "porte": [
+        48,
+        26
+      ],
+      "warp": 3
+    },
+    {
+      "id": 26,
+      "nom": "Tribunal des griefs",
+      "porte": [
+        30,
+        26
+      ],
+      "warp": 4
+    },
+    {
+      "id": 28,
+      "nom": "Archives du Castel",
+      "porte": [
+        30,
+        9
+      ],
+      "warp": 5
+    },
+    {
+      "id": 29,
+      "nom": "Forge des ouvriers",
+      "porte": [
+        60,
+        9
+      ],
+      "warp": 6
+    },
+    {
+      "id": 30,
+      "nom": "Atelier des soupapes",
+      "porte": [
+        73,
+        8
+      ],
+      "warp": 7
+    },
+    {
+      "id": 31,
+      "nom": "Capitainerie des cendres",
+      "porte": [
+        48,
+        44
+      ],
+      "warp": 8
+    },
+    {
+      "id": 32,
+      "nom": "Maison des ouvriers",
+      "porte": [
+        21,
+        44
+      ],
+      "warp": 9
+    }
+  ],
+  "pnj_exterieurs_nouveaux": 18,
+  "pnj_interieurs_nouveaux": 18,
+  "metatiles_portes": 5,
+  "transitions_interieures_verifiees": 20,
+  "transitions_exterieures_nouvelles": 9,
+  "panneaux_nouveaux": 9,
+  "cases_accessibles": 3480,
+  "stock": [
+    4,
+    3,
+    13,
+    14,
+    17,
+    18,
+    22
+  ],
+  "allocation": "0x1d63000",
+  "octets_nouveaux": 20844,
+  "roundtrip": true,
+  "emulator": false,
+  "limites": [
+    "Reconstruction indépendante, pas identique à V59 historique.",
+    "Décors et sprites intérieurs natifs.",
+    "Portes non animées, comportement 0x60; pas de test réel du moteur.",
+    "Respawn personnalisé non configuré.",
+    "Épreuve des vannes et boss à intégrer.",
+    "Patch, générateur et aperçus dans la sauvegarde ZIP locale."
+  ]
+}
