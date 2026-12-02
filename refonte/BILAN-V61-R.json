@@ -1,0 +1,37 @@
+{
+  "version": "V61-R",
+  "base_crc": "51473108",
+  "crc32": "2511ED01",
+  "sha256": "a7e3d7ce277e342a5c0f5495bedd49736510247390c56a5cbc12e42b91ef83b9",
+  "variable": "0x40f8",
+  "valves": [
+    [
+      3,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "interactions": 5,
+  "passage_cases": 21,
+  "cases_accessibles_avant": 3480,
+  "cases_accessibles_apres": 3501,
+  "tests_scripts": 3167,
+  "allocation": "0x18d3000",
+  "octets_nouveaux": 23350,
+  "roundtrip": true,
+  "emulator": false,
+  "limites": [
+    "Tests interpréteur local, pas de test GBA.",
+    "Refroidissement localisé au canal sud.",
+    "Le boss et la transition vers Tokyo ne sont pas encore intégrés.",
+    "Aperçu de la ROM avec les modifications de métatiles exécutées par interpréteur local.",
+    "Redessin spécial 145 selon moteur de référence; validation en émulateur nécessaire."
+  ]
+}
