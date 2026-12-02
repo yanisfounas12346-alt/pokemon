@@ -1,0 +1,46 @@
+{
+  "version": "V62-R",
+  "base_crc": "2511ED01",
+  "crc32": "E75D3179",
+  "sha256": "259a3af8d7a8437319f69da2b4577805fa747a2b89d07015052fbfa184622d6c",
+  "quetes": [
+    "Les deux marteaux",
+    "La dernière commande",
+    "Les braises du passé",
+    "La forge silencieuse",
+    "Le Pokémon du déserteur",
+    "Les fenêtres rouges",
+    "Le pêcheur et la cendre",
+    "La dette d’Antonio",
+    "Le prix du silence",
+    "Un dimanche sans marteaux"
+  ],
+  "pnj_scripts_modifies": 30,
+  "issues": 20,
+  "registres": [
+    [
+      9,
+      4
+    ],
+    [
+      10,
+      4
+    ]
+  ],
+  "flags": [
+    "0x493",
+    "0x4ce"
+  ],
+  "tests_scripts": 384,
+  "allocation": "0x1821000",
+  "octets_nouveaux": 18012,
+  "roundtrip": true,
+  "emulator": false,
+  "limites": [
+    "Quêtes dialoguées, pas de modification physique des quartiers ni de combat.",
+    "Conséquences textuelles persistantes et récompenses égales entre choix.",
+    "Repères sur les images ajoutés pour la lecture, pas intégrés comme sprites.",
+    "Tests bytecode locaux, pas de validation en émulateur.",
+    "Boss et passage vers Tokyo restent à intégrer."
+  ]
+}
