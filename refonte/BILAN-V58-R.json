@@ -1,0 +1,31 @@
+{
+  "version": "V58-R",
+  "base_crc": "EBE70A17",
+  "crc32": "A0ABD22B",
+  "sha256": "cb760bc0d559238b0431d00f06f9ae3e60cbaeda6187d03ae1fcb2fdab8d1aab",
+  "dimensions": [
+    80,
+    64
+  ],
+  "buffer": 7410,
+  "facades": 20,
+  "motifs_8x8": 322,
+  "metatiles": 343,
+  "cases_accessibles": 3489,
+  "ponts": 3,
+  "panneaux": 9,
+  "pnj_preserves": 2,
+  "transition_preservee": true,
+  "layout_id": 442,
+  "layouts_preserves": 441,
+  "allocation": "0x1d48000",
+  "octets_nouveaux": 30940,
+  "roundtrip": true,
+  "emulator": false,
+  "limites": [
+    "Reconstruction indépendante, V57 historique non reconstruite.",
+    "Façades décoratives, intérieurs et vannes non intégrés.",
+    "Aperçu statique.",
+    "Patch, générateur et sauvegarde ZIP fournis localement."
+  ]
+}
