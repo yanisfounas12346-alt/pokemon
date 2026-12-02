@@ -1,0 +1,90 @@
+{
+  "version": "V60-R",
+  "base_crc": "58537FF7",
+  "crc32": "51473108",
+  "sha256": "1be5b449cfa8566054793a26d8746768a836aa79a7fc2b9dcee5d65a45af5b5a",
+  "interieurs": [
+    {
+      "carte": 26,
+      "nom": "Tribunal des griefs",
+      "layout": 443,
+      "dimensions": [
+        13,
+        13
+      ],
+      "cases": 169,
+      "accessibles": 107,
+      "pnj": 3,
+      "sorties": 2
+    },
+    {
+      "carte": 28,
+      "nom": "Archives du Castel",
+      "layout": 444,
+      "dimensions": [
+        11,
+        8
+      ],
+      "cases": 88,
+      "accessibles": 58,
+      "pnj": 2,
+      "sorties": 2
+    },
+    {
+      "carte": 29,
+      "nom": "Forge des ouvriers",
+      "layout": 445,
+      "dimensions": [
+        11,
+        8
+      ],
+      "cases": 88,
+      "accessibles": 58,
+      "pnj": 2,
+      "sorties": 2
+    },
+    {
+      "carte": 30,
+      "nom": "Atelier des soupapes",
+      "layout": 446,
+      "dimensions": [
+        11,
+        8
+      ],
+      "cases": 88,
+      "accessibles": 59,
+      "pnj": 1,
+      "sorties": 2
+    },
+    {
+      "carte": 31,
+      "nom": "Capitainerie des cendres",
+      "layout": 447,
+      "dimensions": [
+        11,
+        8
+      ],
+      "cases": 88,
+      "accessibles": 58,
+      "pnj": 2,
+      "sorties": 2
+    }
+  ],
+  "motifs_8x8": 79,
+  "metatiles": 44,
+  "cases_redecorees": 521,
+  "layouts_preserves": 442,
+  "tests_connectivite": 5,
+  "allocation": "0x18d1000",
+  "octets_nouveaux": 7168,
+  "roundtrip": true,
+  "emulator": false,
+  "limites": [
+    "Reconstruction indépendante, pas identique à V60 historique.",
+    "Décors statiques, vannes décoratives uniquement.",
+    "Pas de changement des façades extérieures.",
+    "Comportement décoratif natif 0x86 retiré sur quatre cases bloquées ; sorties et collisions préservées.",
+    "Pas de validation en émulateur.",
+    "Patch et générateur dans la sauvegarde ZIP locale."
+  ]
+}
